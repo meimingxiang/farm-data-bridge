@@ -1,6 +1,6 @@
 {
  "device": "蓝图",
- "fetched_at": "2026-11-29T16:03:01+08:00",
+ "fetched_at": "2026-11-29T20:03:01+08:00",
  "buttons": [
   {
    "name": "蓝图大号",
@@ -369,20 +369,20 @@
     "name": "蓝图微信小号",
     "infoCount": 22,
     "mutationCount": 0,
-    "lastUpdateTime": "2026-11-29T07:16:13.434Z"
+    "lastUpdateTime": "2026-11-29T10:30:11.180Z"
    },
    "info": [
     {
      "seq": 1,
      "nickname": "蓝图Q28",
      "level": "79",
-     "maturity": "周7|18:07",
+     "maturity": "",
      "plant": "牛油果",
-     "lastTime": "14:03",
+     "lastTime": "18:11",
      "daily": "领完",
      "wish": "蓝图Q25-0",
-     "gold": "2.32亿",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 2,
@@ -390,35 +390,35 @@
      "level": "50",
      "maturity": "周1|01:34",
      "plant": "猕猴桃",
-     "lastTime": "14:06",
+     "lastTime": "18:13",
      "daily": "领完",
      "wish": "蓝图Q48-10",
      "gold": "506.81万",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 3,
-     "nickname": "蓝图Q31上",
+     "nickname": "蓝图Q31",
      "level": "86",
-     "maturity": "周7|18:12",
+     "maturity": "",
      "plant": "牛油果",
-     "lastTime": "14:09",
+     "lastTime": "18:15",
      "daily": "领完",
      "wish": "蓝图Q36-0",
-     "gold": "2.57亿",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 4,
      "nickname": "蓝图Q27",
      "level": "79",
-     "maturity": "周7|18:13",
+     "maturity": "",
      "plant": "牛油果",
-     "lastTime": "14:12",
+     "lastTime": "18:17",
      "daily": "领完",
      "wish": "蓝图Q38-0",
-     "gold": "3.21亿",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 5,
@@ -426,23 +426,23 @@
      "level": "50",
      "maturity": "周1|01:41",
      "plant": "荞麦",
-     "lastTime": "14:16",
+     "lastTime": "18:18",
      "daily": "领完",
      "wish": "蓝图415-0",
      "gold": "1262.52万",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 6,
-     "nickname": "蓝图Q326",
+     "nickname": "蓝图Q32",
      "level": "86",
-     "maturity": "周7|18:18",
+     "maturity": "",
      "plant": "牛油果",
-     "lastTime": "14:19",
+     "lastTime": "18:20",
      "daily": "领完",
      "wish": "蓝图Q36-0",
-     "gold": "2.43亿",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 7,
@@ -454,19 +454,19 @@
      "daily": "领完",
      "wish": "蓝图Q40-0",
      "gold": "9680.12万",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 8,
      "nickname": "蓝图Q11",
      "level": "50",
-     "maturity": "周1|01:48",
+     "maturity": "周1|01:47",
      "plant": "荞麦",
-     "lastTime": "14:26",
+     "lastTime": "18:22",
      "daily": "领完",
      "wish": "蓝图415-0",
      "gold": "1520.30万",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 9,
@@ -478,7 +478,7 @@
      "daily": "领完",
      "wish": "蓝图Q36-3",
      "gold": "2.00亿",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 10,
@@ -490,19 +490,19 @@
      "daily": "领完",
      "wish": "蓝图Q40-0",
      "gold": "1.98亿",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 11,
      "nickname": "蓝图Q10",
      "level": "51",
-     "maturity": "周1|01:54",
+     "maturity": "周1|01:53",
      "plant": "荞麦",
-     "lastTime": "14:37",
+     "lastTime": "18:24",
      "daily": "领完",
      "wish": "蓝图415-3",
      "gold": "539.23万",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 12,
@@ -514,7 +514,7 @@
      "daily": "领完",
      "wish": "蓝图Q37.-0",
      "gold": "7.26亿",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 13,
@@ -526,7 +526,7 @@
      "daily": "领完",
      "wish": "蓝图Q40-0",
      "gold": "1.36亿",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 14,
@@ -538,7 +538,7 @@
      "daily": "领完",
      "wish": "蓝图Q37-0",
      "gold": "3.64亿",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 15,
@@ -550,7 +550,7 @@
      "daily": "领完",
      "wish": "蓝图Q371-1",
      "gold": "7027.68万",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 16,
@@ -562,7 +562,7 @@
      "daily": "领完",
      "wish": "蓝图Q26中-0",
      "gold": "7050.21万",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 17,
@@ -574,7 +574,7 @@
      "daily": "领完",
      "wish": "蓝图Q26-0",
      "gold": "1.05亿",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 18,
@@ -586,19 +586,19 @@
      "daily": "领完",
      "wish": "蓝图Q26-6",
      "gold": "1.17亿",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 19,
      "nickname": "蓝图Q15",
      "level": "65",
-     "maturity": "周1|06:27",
+     "maturity": "周1|06:26",
      "plant": "梨子",
-     "lastTime": "15:05",
+     "lastTime": "18:27",
      "daily": "领完",
      "wish": "蓝图Q25-0",
      "gold": "410.25万",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 20,
@@ -610,7 +610,7 @@
      "daily": "领完",
      "wish": "蓝图Q38-0",
      "gold": "2.14亿",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 21,
@@ -622,7 +622,7 @@
      "daily": "领完",
      "wish": "蓝图Q38-1",
      "gold": "6629.69万",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     },
     {
      "seq": 22,
@@ -630,11 +630,11 @@
      "level": "65",
      "maturity": "周1|06:32",
      "plant": "樱桃",
-     "lastTime": "15:15",
+     "lastTime": "18:29",
      "daily": "领完",
      "wish": "蓝图Q25-2",
      "gold": "970.30万",
-     "update_time": "2026-11-29T07:16:13.434Z"
+     "update_time": "2026-11-29T10:30:11.180Z"
     }
    ],
    "mutation": []
@@ -645,20 +645,20 @@
     "name": "蓝图QQ小号",
     "infoCount": 18,
     "mutationCount": 0,
-    "lastUpdateTime": "2026-11-29T06:53:53.317Z"
+    "lastUpdateTime": "2026-11-29T10:39:09.340Z"
    },
    "info": [
     {
      "seq": 1,
-     "nickname": "蓝图Q41一",
+     "nickname": "蓝图Q41",
      "level": "87",
-     "maturity": "周7|18:07",
+     "maturity": "",
      "plant": "牛油果",
-     "lastTime": "14:03",
+     "lastTime": "18:11",
      "daily": "领完",
      "wish": "蓝图Q34-0",
-     "gold": "2.79亿",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 2,
@@ -666,35 +666,35 @@
      "level": "66",
      "maturity": "周1|05:53",
      "plant": "樱桃",
-     "lastTime": "14:06",
+     "lastTime": "18:13",
      "daily": "领完",
      "wish": "蓝图Q35-0",
      "gold": "9194.79万",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 3,
      "nickname": "蓝图Q48",
      "level": "51",
-     "maturity": "周1|01:36",
+     "maturity": "周1|01:35",
      "plant": "荞麦",
-     "lastTime": "14:08",
+     "lastTime": "18:14",
      "daily": "领完",
      "wish": "蓝图Q13-10",
      "gold": "580.55万",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 4,
      "nickname": "蓝图Q26",
      "level": "80",
-     "maturity": "周7|18:13",
+     "maturity": "",
      "plant": "牛油果",
-     "lastTime": "14:11",
+     "lastTime": "18:16",
      "daily": "领完",
      "wish": "蓝图Q34-0",
-     "gold": "2.52亿",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 5,
@@ -702,155 +702,155 @@
      "level": "51",
      "maturity": "周1|01:39",
      "plant": "荞麦",
-     "lastTime": "14:14",
+     "lastTime": "18:17",
      "daily": "领完",
      "wish": "蓝图Q12-10",
      "gold": "273.70万",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 6,
      "nickname": "蓝图Q42",
      "level": "87",
-     "maturity": "周7|18:16",
+     "maturity": "",
      "plant": "牛油果",
-     "lastTime": "14:17",
+     "lastTime": "18:20",
      "daily": "领完",
      "wish": "蓝图Q31-0",
-     "gold": "3.56亿",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 7,
      "nickname": "蓝图Q25",
      "level": "79",
-     "maturity": "周7|18:17",
+     "maturity": "",
      "plant": "牛油果",
-     "lastTime": "14:20",
+     "lastTime": "18:22",
      "daily": "领完",
      "wish": "蓝图Q31-0",
-     "gold": "2.86亿",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 8,
      "nickname": "蓝图Q24",
      "level": "80",
-     "maturity": "周7|18:19",
+     "maturity": "",
      "plant": "牛油果",
-     "lastTime": "14:23",
+     "lastTime": "18:23",
      "daily": "领完",
      "wish": "蓝图Q31-2",
-     "gold": "1.85亿",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 9,
      "nickname": "蓝图Q36",
      "level": "86",
-     "maturity": "周7|18:21",
+     "maturity": "",
      "plant": "牛油果",
-     "lastTime": "14:26",
+     "lastTime": "18:25",
      "daily": "领完",
      "wish": "蓝图Q43-0",
-     "gold": "11.68亿",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 10,
      "nickname": "蓝图Q23",
      "level": "80",
-     "maturity": "周7|18:22",
+     "maturity": "",
      "plant": "牛油果",
-     "lastTime": "14:29",
+     "lastTime": "18:26",
      "daily": "领完",
      "wish": "蓝图Q30-0",
-     "gold": "2.00亿",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 11,
      "nickname": "蓝图Q37",
      "level": "86",
-     "maturity": "周7|18:24",
+     "maturity": "",
      "plant": "牛油果",
-     "lastTime": "14:32",
+     "lastTime": "18:27",
      "daily": "领完",
      "wish": "蓝图Q43-0",
-     "gold": "9.70亿",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 12,
      "nickname": "蓝图Q22",
      "level": "77",
-     "maturity": "周7|18:25",
+     "maturity": "",
      "plant": "枇杷",
-     "lastTime": "14:35",
+     "lastTime": "18:29",
      "daily": "领完",
      "wish": "蓝图Q43-2",
-     "gold": "6.73亿",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 13,
-     "nickname": "蓝图Q38一",
+     "nickname": "蓝图Q38",
      "level": "87",
-     "maturity": "周7|18:27",
+     "maturity": "",
      "plant": "牛油果",
-     "lastTime": "14:38",
+     "lastTime": "18:31",
      "daily": "领完",
      "wish": "蓝图Q30-0",
-     "gold": "6.75亿",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 14,
      "nickname": "蓝图Q44",
      "level": "74",
-     "maturity": "周7|18:29",
+     "maturity": "",
      "plant": "枇杷",
-     "lastTime": "14:41",
+     "lastTime": "18:32",
      "daily": "领完",
      "wish": "蓝图Q35-0",
-     "gold": "7677.30万",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 15,
-     "nickname": "蓝图Q39-",
+     "nickname": "蓝图Q39",
      "level": "87",
-     "maturity": "周7|18:30",
+     "maturity": "",
      "plant": "牛油果",
-     "lastTime": "14:44",
+     "lastTime": "18:34",
      "daily": "领完",
      "wish": "蓝图Q30--1",
-     "gold": "2.35亿",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 16,
      "nickname": "蓝图Q45",
      "level": "74",
-     "maturity": "周7|18:32",
+     "maturity": "",
      "plant": "枇杷",
-     "lastTime": "14:47",
+     "lastTime": "18:35",
      "daily": "领完",
      "wish": "蓝图Q35-1",
-     "gold": "7805.36万",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 17,
      "nickname": "蓝图Q40",
      "level": "87",
-     "maturity": "周7|18:34",
+     "maturity": "",
      "plant": "牛油果",
-     "lastTime": "14:50",
+     "lastTime": "18:37",
      "daily": "领完",
      "wish": "蓝图Q10-10",
-     "gold": "2.92亿",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "gold": "",
+     "update_time": "2026-11-29T10:39:09.340Z"
     },
     {
      "seq": 18,
@@ -858,11 +858,11 @@
      "level": "66",
      "maturity": "周1|06:19",
      "plant": "樱桃",
-     "lastTime": "14:53",
+     "lastTime": "18:38",
      "daily": "领完",
      "wish": "蓝图Q34-4",
      "gold": "9217.27万",
-     "update_time": "2026-11-29T06:53:53.317Z"
+     "update_time": "2026-11-29T10:39:09.340Z"
     }
    ],
    "mutation": []
