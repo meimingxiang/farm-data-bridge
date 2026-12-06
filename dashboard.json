@@ -1,40 +1,40 @@
 {
- "summary": "[claw] 采集完成 2026-12-06T08:03:01+08:00：蓝图大号22条/金币24.11亿(已知1)；蓝图微信小号22条/金币0.78亿(已知4)；蓝图QQ小号18条/金币0.18亿(已知2)；118祝福号118条/金币11.64亿(已知118)",
+ "summary": "[claw] 采集完成 2026-12-06T16:03:01+08:00：蓝图大号22条/金币73.2亿(已知22)；蓝图微信小号22条/金币42.98亿(已知22)；蓝图QQ小号18条/金币83.32亿(已知18)；118祝福号118条/金币9.99亿(已知118)",
  "source": "claw",
- "fetched_at": "2026-12-06T08:03:01+08:00",
- "snapshot": "snapshot_20261206_080301.json",
+ "fetched_at": "2026-12-06T16:03:01+08:00",
+ "snapshot": "snapshot_20261206_160301.json",
  "accounts": [
   {
    "name": "蓝图大号",
    "rows": 22,
-   "gold_known": 1,
-   "gold_total_yi": 24.11,
+   "gold_known": 22,
+   "gold_total_yi": 73.2,
    "daily_done": 0,
-   "upload": "2026-12-05T23:01:57.606Z"
+   "upload": "2026-12-06T03:06:16.739Z"
   },
   {
    "name": "蓝图微信小号",
    "rows": 22,
-   "gold_known": 4,
-   "gold_total_yi": 0.78,
+   "gold_known": 22,
+   "gold_total_yi": 42.98,
    "daily_done": 0,
-   "upload": "2026-12-05T23:00:18.821Z"
+   "upload": "2026-12-06T03:06:09.268Z"
   },
   {
    "name": "蓝图QQ小号",
    "rows": 18,
-   "gold_known": 2,
-   "gold_total_yi": 0.18,
-   "daily_done": 0,
-   "upload": "2026-12-05T22:49:59.256Z"
+   "gold_known": 18,
+   "gold_total_yi": 83.32,
+   "daily_done": 18,
+   "upload": "2026-12-06T07:44:16.680Z"
   },
   {
    "name": "118祝福号",
    "rows": 118,
    "gold_known": 118,
-   "gold_total_yi": 11.64,
-   "daily_done": 118,
-   "upload": "2026-12-05T23:14:26.286Z"
+   "gold_total_yi": 9.99,
+   "daily_done": 7,
+   "upload": "2026-12-06T06:47:47.378Z"
   }
  ],
  "trend": [
@@ -216,6 +216,14 @@
     {
      "t": "2026-12-06T08:03:01+08:00",
      "gold_yi": null
+    },
+    {
+     "t": "2026-12-06T14:03:01+08:00",
+     "gold_yi": 73.2
+    },
+    {
+     "t": "2026-12-06T16:03:01+08:00",
+     "gold_yi": 73.2
     }
    ]
   },
@@ -397,6 +405,14 @@
     {
      "t": "2026-12-06T08:03:01+08:00",
      "gold_yi": null
+    },
+    {
+     "t": "2026-12-06T14:03:01+08:00",
+     "gold_yi": 42.98
+    },
+    {
+     "t": "2026-12-06T16:03:01+08:00",
+     "gold_yi": 42.98
     }
    ]
   },
@@ -578,6 +594,14 @@
     {
      "t": "2026-12-06T08:03:01+08:00",
      "gold_yi": null
+    },
+    {
+     "t": "2026-12-06T14:03:01+08:00",
+     "gold_yi": 79.03
+    },
+    {
+     "t": "2026-12-06T16:03:01+08:00",
+     "gold_yi": 83.32
     }
    ]
   },
@@ -759,13 +783,21 @@
     {
      "t": "2026-12-06T08:03:01+08:00",
      "gold_yi": 11.64
+    },
+    {
+     "t": "2026-12-06T14:03:01+08:00",
+     "gold_yi": 11.64
+    },
+    {
+     "t": "2026-12-06T16:03:01+08:00",
+     "gold_yi": 9.99
     }
    ]
   }
  ],
  "ops": {
   "date": "2026-12-06",
-  "now": "08:08",
+  "now": "16:08",
   "deadlines": {
    "fg_am": "主号 6:20–8:00 / 118 号 0–5 点",
    "daily": "主号 14:00 前 / 118 号 15–24 点",
@@ -775,18 +807,18 @@
   "accounts": [
    {
     "name": "蓝图大号",
-    "last_upload": "2026-12-05T23:01:57.606Z",
+    "last_upload": "2026-12-06T03:06:16.739Z",
     "first_zone": {
      "seq": 1,
-     "nick": "蓝图421一",
+     "nick": "蓝图421",
      "plant": "牛油果",
-     "maturity": "周7|18:09"
+     "maturity": "周7|18:08"
     },
     "last_zone": {
      "seq": 22,
      "nick": "蓝图429",
      "plant": "牛油果",
-     "maturity": "周7|18:48"
+     "maturity": "周7|18:47"
     },
     "prev_zone": {
      "seq": 21,
@@ -798,7 +830,7 @@
      "seq": 22,
      "nick": "蓝图429",
      "plant": "牛油果",
-     "maturity": "周7|18:48"
+     "maturity": "周7|18:47"
     },
     "checks": {
      "fg_am": {
@@ -807,13 +839,13 @@
       "label": "早班 · 16金"
      },
      "daily": {
-      "status": "pending",
-      "detail": "0/22 已做（8:03）",
+      "status": "missed",
+      "detail": "0/22 未做（8:03）",
       "label": "日常 · 14:00 前"
      },
      "wish": {
-      "status": "pending",
-      "detail": "0/22（14:00 点后统计）",
+      "status": "done",
+      "detail": "21/21 已祈福 2.8分/区（14:03）",
       "label": "祈福 · 16:00 前"
      },
      "fg_pm": {
@@ -825,7 +857,7 @@
    },
    {
     "name": "蓝图微信小号",
-    "last_upload": "2026-12-05T23:00:18.821Z",
+    "last_upload": "2026-12-06T03:06:09.268Z",
     "first_zone": {
      "seq": 1,
      "nick": "蓝图Q28",
@@ -836,19 +868,19 @@
      "seq": 22,
      "nick": "蓝图Q14",
      "plant": "樱桃",
-     "maturity": "周1|06:30"
+     "maturity": "周1|06:29"
     },
     "prev_zone": {
      "seq": 21,
      "nick": "蓝图Q29",
      "plant": "牛油果",
-     "maturity": "周7|18:43"
+     "maturity": "周7|18:44"
     },
     "today_latest": {
-     "seq": 20,
-     "nick": "蓝图Q436一",
+     "seq": 21,
+     "nick": "蓝图Q29",
      "plant": "牛油果",
-     "maturity": "周7|18:43"
+     "maturity": "周7|18:44"
     },
     "checks": {
      "fg_am": {
@@ -857,13 +889,13 @@
       "label": "早班 · 16金"
      },
      "daily": {
-      "status": "pending",
-      "detail": "0/22 已做（8:03）",
+      "status": "missed",
+      "detail": "0/22 未做（8:03）",
       "label": "日常 · 14:00 前"
      },
      "wish": {
-      "status": "pending",
-      "detail": "0/22（14:00 点后统计）",
+      "status": "done",
+      "detail": "22/22 已祈福 2.9分/区（14:03）",
       "label": "祈福 · 16:00 前"
      },
      "fg_pm": {
@@ -875,7 +907,7 @@
    },
    {
     "name": "蓝图QQ小号",
-    "last_upload": "2026-12-05T22:49:59.256Z",
+    "last_upload": "2026-12-06T07:44:16.680Z",
     "first_zone": {
      "seq": 1,
      "nick": "蓝图Q41一",
@@ -886,7 +918,7 @@
      "seq": 18,
      "nick": "蓝图Q46",
      "plant": "樱桃",
-     "maturity": "周1|06:20"
+     "maturity": "周1|06:19"
     },
     "prev_zone": {
      "seq": 17,
@@ -907,13 +939,13 @@
       "label": "早班 · 16金"
      },
      "daily": {
-      "status": "pending",
-      "detail": "0/18 已做（8:03）",
+      "status": "late",
+      "detail": "18/18 已做 5.4分/区（16:03）",
       "label": "日常 · 14:00 前"
      },
      "wish": {
-      "status": "pending",
-      "detail": "0/18（14:00 点后统计）",
+      "status": "done",
+      "detail": "18/18 已祈福 2.7分/区（14:03）",
       "label": "祈福 · 16:00 前"
      },
      "fg_pm": {
@@ -925,30 +957,30 @@
    },
    {
     "name": "118祝福号",
-    "last_upload": "2026-12-05T23:14:26.286Z",
+    "last_upload": "2026-12-06T06:47:47.378Z",
     "first_zone": {
      "seq": 1,
      "nick": "蓝图100",
      "plant": "杨桃",
-     "maturity": "周7|02:33"
+     "maturity": "周7|19:09"
     },
     "last_zone": {
      "seq": 118,
      "nick": "蓝图Q217",
      "plant": "西瓜",
-     "maturity": "周7|18:57"
+     "maturity": "周7|19:24"
     },
     "prev_zone": {
      "seq": 117,
      "nick": "蓝图Q216",
      "plant": "西瓜",
-     "maturity": "周7|18:50"
+     "maturity": "周7|19:18"
     },
     "today_latest": {
-     "seq": 116,
-     "nick": "蓝图Q215",
-     "plant": "辣椒",
-     "maturity": "周7|19:41"
+     "seq": 74,
+     "nick": "蓝图Q173",
+     "plant": "木瓜",
+     "maturity": "周7|23:56"
     },
     "checks": {
      "fg_am": {
@@ -958,12 +990,12 @@
      },
      "daily": {
       "status": "pending",
-      "detail": "0/118（15:00 点后统计）",
+      "detail": "7/118 已做 3.7分/区（16:03）",
       "label": "日常 · 15–24 点"
      },
      "wish": {
-      "status": "pending",
-      "detail": "0/118 已祈福（8:03）",
+      "status": "missed",
+      "detail": "112/118 未祈福 3.7分/区（16:03）",
       "label": "祈福 · 8–15 点"
      },
      "fg_pm": {
